@@ -93,6 +93,14 @@ a:hover {
   color: var(--ink);
   margin: 0 0 10px;
 }
+.author-hero h1 .hero-sub {
+  display: inline-block;
+  font-size: 0.66em;
+  font-weight: 400;
+  color: var(--ink2);
+  line-height: 1.25;
+}
+
 .hero-deck {
   font-size: 16.5px;
   line-height: 1.5;
