@@ -80,7 +80,12 @@
         esc(UI.tags[k] || k) + ' <span class="cnt">' + (tagCounts[k] || 0) + '</span></button>';
     };
     document.getElementById('tag-row-types').innerHTML = TYPE_TAGS.map(makeBtn).join('');
-    document.getElementById('tag-row-topics').innerHTML = TOPIC_TAGS.map(makeBtn).join('');
+    const sortedTopics = TOPIC_TAGS.slice().sort(function (a, b) {
+      const diff = (tagCounts[b] || 0) - (tagCounts[a] || 0);
+      if (diff !== 0) return diff;
+      return String(UI.tags[a] || a).localeCompare(String(UI.tags[b] || b), LANG);
+    });
+    document.getElementById('tag-row-topics').innerHTML = sortedTopics.map(makeBtn).join('');
   }
 
   function populateYears() {
