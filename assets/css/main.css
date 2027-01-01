@@ -68,9 +68,9 @@ a:hover {
 /* Author Hero */
 .author-hero {
   display: flex;
-  align-items: center;
-  gap: 32px;
-  margin-bottom: 36px;
+  align-items: flex-start;
+  gap: 28px;
+  margin-bottom: 24px;
 }
 @media (max-width: 680px) {
   .author-hero { flex-direction: column; align-items: flex-start; gap: 20px; }
@@ -83,6 +83,7 @@ a:hover {
   border: 1px solid var(--rule);
   background: var(--band);
   display: block;
+  margin-top: 6px;
 }
 .hero-text h1 {
   font-family: var(--serif);
@@ -107,15 +108,23 @@ a:hover {
   font-size: 16.5px;
   line-height: 1.5;
   color: var(--mute);
-  margin: 0 0 14px;
+  margin: 0;
   max-width: 66ch;
+}
+.profile-links-band {
+  border-top: 1px solid var(--hair);
+  padding: 13px 0;
 }
 .profile-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 14px;
-  font-size: 14px;
+  gap: 6px 11px;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.profile-links .cv-link {
+  font-weight: 500;
 }
 .profile-links a { white-space: nowrap; }
 .profile-links .sep { color: var(--rule); user-select: none; }
@@ -130,7 +139,7 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 20px;
-  border-top: 1.5px solid var(--rule);
+  border-top: 1px solid var(--hair);
   border-bottom: 1px solid var(--hair);
   padding: 24px 0;
   margin-bottom: 30px;
@@ -562,4 +571,34 @@ footer {
 @media print {
   .nav-chevrons, .filters-band { display: none !important; }
   body { background: #fff; }
+}
+
+/* Minimal CV Placeholder */
+.cv-placeholder {
+  max-width: 720px;
+  padding: 36px 0 48px;
+}
+.cv-placeholder h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(28px, 3.6vw, 40px);
+  line-height: 1.15;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+.cv-placeholder .cv-sub {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--mute);
+  margin: 0 0 24px;
+}
+.cv-status-box {
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  padding: 18px 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink2);
+  margin-bottom: 24px;
 }
