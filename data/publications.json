@@ -1,0 +1,1710 @@
+[
+  {
+    "id": 1,
+    "year": 2026,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "cartarescu"
+    ],
+    "citation": "Бражук, В. (2026, в печати). Рецепция румынской литературы в России (1991–2024): Феномен прозы Мирчи Кэртэреску. В М. А. Дремов (Ред.), Литература в контексте культуры: материалы Международной научной конференции XXXVIII Пуришевские чтения (Москва, 8–10 апреля 2026 г.). МПГУ.",
+    "meta": "(0,64 а. л.)",
+    "links": [],
+    "in_press": true,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 2,
+    "year": 2026,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "visniec",
+      "starostina",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2026). Метатекстуальность и паратекстуальные стратегии перевода в романе Матея Вишнека «Торговец зачинами романов». В Б. Гюнеш & Ш. Рамазанова (Ред.), 1st International Online Conference «World Languages, Translation and Culture: „A Book within a Book“» (полные тексты докладов конференции, декабрь 2026 г.) (с. 298–304). Duvar Yayınları. E-ISBN 978-625-5414-26-7.",
+    "meta": "(0,51 а. л.)  |  Duvar Yayınları",
+    "links": [
+      {
+        "label": "Duvar Yayınları",
+        "url": "https://www.duvaryayinlari.com/icerik/e-kitaplar/tam-metin-bildiri-kitabi-full-text-conference-proceedings-editorler-editors-prof-dr-bahar-gunes-doc-dr-shalala-ramazanova-isbn-978-625-5414-26-7"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 3,
+    "year": 2026,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "visniec",
+      "starostina",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2026, октябрь). Метатекстуальность и паратекстуальные стратегии перевода в романе Матея Вишнека «Торговец зачинами романов» [Тезисы]. В 1st International Online Conference «World Languages, Translation and Culture: „A Book within a Book“» (тезисы докладов конференции, 26–27 сентября 2026 г.) (с. 111–112). E-ISBN 978-625-5471-30-7.",
+    "meta": "Zenodo",
+    "links": [
+      {
+        "label": "Zenodo",
+        "url": "https://zenodo.org/records/23595258"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 4,
+    "year": 2026,
+    "type": "abstract",
+    "lang": "RO",
+    "tags": [
+      "abstract",
+      "visniec",
+      "starostina",
+      "postmodern"
+    ],
+    "citation": "Brajuc, V. (2026). Metafiction and urban absurdity: Translation strategies in Matei Vișniec’s novel “Panic Syndrome in the City of Lights” [Abstract]. In I. Ivanić & V. Popović (Eds.), Language, literature, history, culture and new technologies in education: Programme and book of abstracts (3–5 November 2026, Novi Sad) (p. 76). Faculty of Philosophy, University of Novi Sad. ISBN 978-86-6065-995-0.",
+    "meta": "(0.05 a. s.)  |  University of Novi Sad",
+    "links": [
+      {
+        "label": "University of Novi Sad",
+        "url": "https://digitalna.ff.uns.ac.rs/sadrzaj/2026/978-86-6065-995-0"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 5,
+    "year": 2026,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "cartarescu",
+      "starostina"
+    ],
+    "citation": "Brajuc, V. (2026). Вина и искупление в рассказе Мирчи Кэртэреску «Со спины уши»: специфика отражения смыслов оригинала в переводе на русский язык. В А. Кощуг & Е. Фогель (Ред.), Proceedings of the 2nd International Scientific Online Colloquium on Translation and Interpreting Studies (January 24th, 2026, Bălți) (с. 210–216). CEU US. ISBN 978-9975-50-385-3.",
+    "meta": "(0,47 а. л.)  |  DOI: 10.62413/cqm.2026.20  |  OJS USARB",
+    "links": [
+      {
+        "label": "DOI: 10.62413/cqm.2026.20",
+        "url": "https://doi.org/10.62413/cqm.2026.20"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.cti.usarb.md/index.php/1/article/view/65"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 6,
+    "year": 2026,
+    "type": "journal",
+    "lang": "RO",
+    "tags": [
+      "journal",
+      "cartarescu",
+      "starostina"
+    ],
+    "citation": "Brajuc, V. (2026). Analysis of the Russian translation of the short story “With Ears on the Back” by Mircea Cărtărescu (from the collection “Why We Love Women”). Didactica Danubiensis, 6(1), 174–182. ISSN 2821-4374 (Print), 3008-2617 (Online).",
+    "meta": "(0.51 a. s.)  |  Didactica Danubiensis",
+    "links": [
+      {
+        "label": "Didactica Danubiensis",
+        "url": "https://dj.univ-danubius.ro/index.php/DD/article/view/3850"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 7,
+    "year": 2026,
+    "type": "conference",
+    "lang": "RO",
+    "tags": [
+      "conference",
+      "cartarescu"
+    ],
+    "citation": "Brajuc, V. (2026). Receptarea literaturii române în Rusia (1991–2024): fenomenul prozei lui Mircea Cărtărescu. În Probleme de filologie: aspecte teoretice și practice: Materialele Conferinței Științifice Internaționale, ediția a XII-a, 4 decembrie 2025 (pp. 108–111). [s. n.]. ISBN 978-9975-50-378-5.",
+    "meta": "(0,31 c. a.)  |  DOI (Zenodo): 10.5281/zenodo.20374308  |  RIORA USARB",
+    "links": [
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.20374308",
+        "url": "https://doi.org/10.5281/zenodo.20374308"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/af5818e2-6d2d-40d1-b311-7141d9b2c40b"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 8,
+    "year": 2026,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Brajuc, V. (2026). «Школа для дураков» Саши Соколова: к вопросу об изучении поэтической структуры романа. В А. Кощуг & Е. Фогель (Ред.), 2025: Proceedings of the 1st International Scientific Online Colloquium on Translation and Interpreting Studies (June 21st, 2025, Bălți) (с. 302–321). CEU US. ISBN 978-9975-50-376-1.",
+    "meta": "DOI: 10.62413/cqm.2025.26  |  OJS USARB  |  RIORA USARB",
+    "links": [
+      {
+        "label": "DOI: 10.62413/cqm.2025.26",
+        "url": "https://doi.org/10.62413/cqm.2025.26"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.cti.usarb.md/index.php/1/article/view/26"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/handle/123456789/7366"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 9,
+    "year": 2025,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2025). «Школа для дураков» Саши Соколова: к вопросу об изучении поэтической структуры романа [Тезисы]. В А. Кощуг & Е. Фогель (Ред.), Book of Abstracts of the 1st International Scientific Online Colloquium on Translation and Interpreting Studies (June 21st, 2025, Bălți) (с. 33). CEU US. ISBN 978-9975-50-360-0.",
+    "meta": "DOI: 10.5281/zenodo.16535062  |  RIORA USARB",
+    "links": [
+      {
+        "label": "DOI: 10.5281/zenodo.16535062",
+        "url": "https://doi.org/10.5281/zenodo.16535062"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/handle/123456789/7295"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 10,
+    "year": 2024,
+    "type": "monograph",
+    "lang": "EN",
+    "tags": [
+      "monograph",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2024). The image-symbolic system of the novel “Oblomov” by Ivan Goncharov [Электронное издание]. Pero Publishers. ISBN 978-5-00244-396-3.",
+    "meta": "(10.59 a. s.)  |  Google Книги  |  eLibrary (РИНЦ)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "Google Книги",
+        "url": "https://books.google.md/books?id=ltcSEQAAQBAJ"
+      },
+      {
+        "label": "eLibrary (РИНЦ)",
+        "url": "https://www.elibrary.ru/item.asp?id=68481727"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/4c5b2fd1-dca7-4ffd-9330-ba70528ac3c8/full"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/123106630/"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 11,
+    "year": 2024,
+    "type": "monograph",
+    "lang": "RU",
+    "tags": [
+      "monograph",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2024). Образно-символическая система романа Ивана Гончарова «Обломов» (2-е изд., испр. и доп.) [Электронное издание]. Издательство «Перо». ISBN 978-5-00244-395-6.",
+    "meta": "(9,25 а. л.)  |  Google Книги  |  eLibrary (РИНЦ)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "Google Книги",
+        "url": "https://books.google.ru/books?id=cNcSEQAAQBAJ"
+      },
+      {
+        "label": "eLibrary (РИНЦ)",
+        "url": "https://www.elibrary.ru/item.asp?id=68481734"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/de2af893-e8ed-439b-98df-6f98447dfd12"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/123106401/"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 12,
+    "year": 2024,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "cantemir",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2024). Постмодернистское прочтение «Описания Молдавии» Дмитрия Кантемира. В М. А. Дремов (Ред.), Исторический дискурс в зарубежной литературе: материалы Международной научной конференции XXXVI Пуришевские чтения (Москва, 2024 г.) (с. 373–386). МПГУ. ISBN 978-5-4263-1485-6.",
+    "meta": "(0,77 а. л.)  |  DOI (сборник): 10.31862/9785426314856  |  eLibrary (РИНЦ)  |  Academia",
+    "links": [
+      {
+        "label": "DOI (сборник): 10.31862/9785426314856",
+        "url": "https://doi.org/10.31862/9785426314856"
+      },
+      {
+        "label": "eLibrary (РИНЦ)",
+        "url": "https://elibrary.ru/item.asp?id=81455733"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/123106142"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 13,
+    "year": 2024,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov",
+      "vampilov",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2024, май). Рефлектирующий герой в русской литературе и советском кино. От Онегина и Обломова к Зилову. ВТОРНИК: литературно-художественный онлайн-журнал, (58[77]).",
+    "meta": "(1,38 а. л.)  |  ВТОРНИК",
+    "links": [
+      {
+        "label": "ВТОРНИК",
+        "url": "https://www.vtornik.online/News/77.09"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 14,
+    "year": 2024,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "akhmadulina"
+    ],
+    "citation": "Бражук, В. (2024). Межпредметные связи на занятиях по анализу художественного текста в вузе. В Probleme de filologie: aspecte teoretice și practice: Materialele Conferinței Științifice Internaționale, ediția a X-a, 8 decembrie 2023 (с. 227–230). [s. n.]. ISBN 978-9975-50-323-5.",
+    "meta": "(0,29 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/5118df67-b93e-499a-8e9a-1f2a58ad1e2a/full"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/123104622"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 15,
+    "year": 2024,
+    "type": "translation",
+    "lang": "RU",
+    "tags": [
+      "textbook"
+    ],
+    "citation": "Долгий, А., Феля, А., Енчу, Н., & Ревенко-Бырладяну, А. (2024). История румын и всеобщая история: учебник для 12 класса (А. Петренку, Науч. ред.; В. Бражук, Пер. с рум.). Știința. ISBN 978-9975-85-485-6.",
+    "meta": "(31,68 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 16,
+    "year": 2023,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2023). Японские мотивы в романе Саши Соколова «Школа для дураков». В Е. Н. Черноземова & М. А. Дремов (Ред.), Зарубежная литература в контексте культуры: сборник статей и материалов Международной научной конференции «XXXV Пуришевские чтения» (с. 160–161). ООО «Сам Полиграфист». ISBN 978-5-00166-955-5.",
+    "meta": "(0,08 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 17,
+    "year": 2023,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "tsvetaeva"
+    ],
+    "citation": "Бражук, В. (2023). Хронотоп в «Стихах к сыну» Марины Цветаевой. В круге чтения: литературно-публицистический альманах, (9), 63–65. ISBN 978-9975-3189-7-6; 978-9975-3577-6-0.",
+    "meta": "(0,22 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 18,
+    "year": 2022,
+    "type": "chapter",
+    "lang": "RU",
+    "tags": [
+      "conference"
+    ],
+    "citation": "Бражук, В. (2022). Рефлектирующий герой в русской литературе и советском кино. В Л. Браниште (Ред. и сост.), Языковой и культурный плюрализм: непрерывное переосмысление идентичности: сборник научных статей (с. 31–62). Алетейя. ISBN 978-5-00165-582-4.",
+    "meta": "(1,42 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106091573"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 19,
+    "year": 2022,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract"
+    ],
+    "citation": "Бражук, В. (2022). Тип «лишнего человека» в русской литературе и советском кино. В Литературные эпохи и их герои: сборник статей и материалов Международной научной конференции «XXXIV Пуришевские чтения» (с. 55–57). ООО «Сам Полиграфист». ISBN 978-5-00166-657-8.",
+    "meta": "(0,07 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 20,
+    "year": 2021,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2021). Диалог культур в романе Саши Соколова «Школа для дураков». В VII Юбилейные Соколовские научные чтения к 80-летию филологического факультета МГУ и к 100-летию А. Г. Соколова «Жанр романа: его прошлое, настоящее и будущее в русской литературе»: материалы Международной научной онлайн-конференции (с. 33–34). МГУ.",
+    "meta": "(0,08 а. л.)  |  Филологический факультет МГУ",
+    "links": [
+      {
+        "label": "Филологический факультет МГУ",
+        "url": "https://www.philol.msu.ru/~modern/pict/VII_Sokolov_Cteniya_27_12_2021.pdf"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 21,
+    "year": 2020,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2020). The polysemy of symbols in the novel “Oblomov” by Ivan Goncharov. Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, XII(1), 73–90. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(1.34 a. s.)  |  DOI: 10.62413/lc.2020(1).06  |  DOI (Zenodo): 10.5281/zenodo.7632357  |  OJS USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2020(1).06",
+        "url": "https://doi.org/10.62413/lc.2020(1).06"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.7632357",
+        "url": "https://doi.org/10.5281/zenodo.7632357"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/95"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106090810"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 22,
+    "year": 2019,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2019). The artistic role of symbols in Ivan Goncharov’s “Oblomov”. Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, XI(2), 65–93. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(2.10 a. s.)  |  DOI: 10.62413/lc.2019(2).03  |  DOI (Zenodo): 10.5281/zenodo.7481588  |  OJS USARB  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2019(2).03",
+        "url": "https://doi.org/10.62413/lc.2019(2).03"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.7481588",
+        "url": "https://doi.org/10.5281/zenodo.7481588"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/100"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/783b1b48-b942-4fce-981a-fb771c076511"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106090106"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 23,
+    "year": 2019,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2019). The system of images in Ivan Goncharov’s novel “Oblomov”. Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, XI(1), 59–82. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(1.66 a. s.)  |  DOI: 10.62413/lc.2019(1).05  |  DOI (Zenodo): 10.5281/zenodo.7454124  |  OJS USARB  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2019(1).05",
+        "url": "https://doi.org/10.62413/lc.2019(1).05"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.7454124",
+        "url": "https://doi.org/10.5281/zenodo.7454124"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/106"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/ed6777a9-463a-4400-9d64-ae8999337ee9"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106089575"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 24,
+    "year": 2019,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2019). «Учёба и книги – это самая полная ерунда» (о важности речевой и нравственной культуры в образовании) [Тезисы]. В Международный конгресс «Языковая политика стран Содружества Независимых Государств» (Минск, 2–4 декабря 2019 г.): сборник тезисов (с. 125–126). ГИРЯ им. А. С. Пушкина. ISBN 978-5-98269-212-2.",
+    "meta": "(0,18 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 25,
+    "year": 2018,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2018). The artistic structure of Oblomov’s image. Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, X(2), 27–54. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(1.99 a. s.)  |  DOI: 10.62413/lc.2018(2).02  |  DOI (Zenodo): 10.5281/zenodo.7707643  |  OJS USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2018(2).02",
+        "url": "https://doi.org/10.62413/lc.2018(2).02"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.7707643",
+        "url": "https://doi.org/10.5281/zenodo.7707643"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/109"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106088882"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 26,
+    "year": 2018,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2018). On the problem of Oblomov’s image interpretation. Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, X(1), 27–44. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(1.21 a. s.)  |  DOI: 10.62413/lc.2018(1).02  |  DOI (Zenodo): 10.5281/zenodo.8229223  |  OJS USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2018(1).02",
+        "url": "https://doi.org/10.62413/lc.2018(1).02"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.8229223",
+        "url": "https://doi.org/10.5281/zenodo.8229223"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/115"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/106088450"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 27,
+    "year": 2017,
+    "type": "journal",
+    "lang": "EN",
+    "tags": [
+      "journal",
+      "goncharov",
+      "vampilov",
+      "pushkin"
+    ],
+    "citation": "Brajuc, V. (2017). The reflective hero in Russian literature and Soviet cinema (from Onegin and Oblomov to Zilov). Limbaj și context / Speech and Context: International Journal of Linguistics, Semiotics and Literary Science, IX(2), 65–86. ISSN 1857-4149 (Print), 2953-6812 (Online). Category B.",
+    "meta": "(1.50 a. s.)  |  DOI: 10.62413/lc.2017(2).05  |  DOI (Zenodo): 10.5281/zenodo.5153445  |  OJS USARB  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI: 10.62413/lc.2017(2).05",
+        "url": "https://doi.org/10.62413/lc.2017(2).05"
+      },
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.5153445",
+        "url": "https://doi.org/10.5281/zenodo.5153445"
+      },
+      {
+        "label": "OJS USARB",
+        "url": "https://ojs.sc.usarb.md/index.php/limbaj_context/article/view/126"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/052dc251-3e43-43fd-974f-86940a5ecedd"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104848726"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 28,
+    "year": 2017,
+    "type": "journal",
+    "lang": "RO",
+    "tags": [
+      "journal",
+      "cantemir",
+      "postmodern"
+    ],
+    "citation": "Brajuc, V. (2017). Condiția postmodernă a „Descrierii Moldovei” de D. Cantemir. HYPERION: revistă de cultură, 35(4–5–6), 176–180. ISSN 1453-7354.",
+    "meta": "(0,76 c. a.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104847568"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 29,
+    "year": 2017,
+    "type": "textbook",
+    "lang": "RU",
+    "tags": [
+      "textbook"
+    ],
+    "citation": "Бражук, В. (2017). История всемирной литературы XIX–XX веков: учебно-методическое пособие для студентов факультета филологии (96 с.). Tipografia „Indigo Color”.",
+    "meta": "(3,61 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 30,
+    "year": 2017,
+    "type": "textbook",
+    "lang": "RU",
+    "tags": [
+      "textbook"
+    ],
+    "citation": "Бражук, В. (2017). Методические рекомендации для самостоятельной работы студентов по анализу поэтического текста (51 с.). Tipografia „Indigo Color”.",
+    "meta": "(1,90 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 31,
+    "year": 2016,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2016). Ассоциативная многозначность образа «ветки» в романе Саши Соколова «Школа для дураков». В Relevanța și calitatea formării universitare: competențe pentru prezent și viitor: Materialele conferinței științifice internaționale consacrate celor 70 de ani de la fondarea universității bălțene (8 octombrie 2015) (т. 1, с. 16–19). Universitatea de Stat „Alecu Russo” din Bălți. ISBN 978-9975-50-176-7.",
+    "meta": "(0,39 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/74597a69-db19-4784-83bf-3569c47c677c"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104606899"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 32,
+    "year": 2016,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2016). «Я, право, лени сын!» (мотивы лени и покоя в лирике А. Пушкина). В Научно-методическая конференция «Пушкин и современность», посвящённая 30-летнему юбилею ТЛ им. А. С. Пушкина и республиканскому пушкинскому форуму (Бельцы, 21 октября 2016 г.): сборник статей (с. 31–35). Tipografia Universității de Stat „Alecu Russo” din Bălți. ISBN 978-9975-50-180-4.",
+    "meta": "(0,30 а. л.)  |  DOI (Zenodo): 10.5281/zenodo.3375221  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "DOI (Zenodo): 10.5281/zenodo.3375221",
+        "url": "https://doi.org/10.5281/zenodo.3375221"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/c07bc1c2-a8b3-43c0-b23d-5bd6d7cd21c9"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104608636"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 33,
+    "year": 2016,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "akhmadulina"
+    ],
+    "citation": "Бражук, В. (2016). Содержательная форма стихотворения Беллы Ахмадулиной «По улице моей который год…» (раскрытие термина теории литературы на практическом занятии в вузе). В Традиции и новаторство в филологических исследованиях: сборник статей Международной научной конференции (27 октября 2015 г.) (т. 2, с. 94–96). Universitatea de Stat „Alecu Russo” din Bălți. ISBN 978-9975-50-184-2.",
+    "meta": "(0,23 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/8a8cd4c4-c832-4acd-a650-c35d1409539e"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104607531"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 34,
+    "year": 2015,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "vampilov"
+    ],
+    "citation": "Бражук, В. (2015). Анализ драматического текста ХХ века в лицее (на примере пьесы А. Вампилова «Утиная охота»). В А. А. Курулёнок (Ред.), Сборник статей Пятой Всероссийской научно-практической конференции с международным участием, посвящённой 25-летию Куйбышевского филиала НГПУ (27 января 2015 г., г. Куйбышев) (с. 289–294). Изд-во ООО «Немо Пресс». ISBN 978-5-903978-61-8.",
+    "meta": "(0,31 а. л.)  |  ИСГИ (PDF)  |  Academia",
+    "links": [
+      {
+        "label": "ИСГИ (PDF)",
+        "url": "https://isgi.ru/sites/isgi.ru/files/text_2015.pdf"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104606198"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 35,
+    "year": 2015,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference"
+    ],
+    "citation": "Бражук, В. (2015). Анализ повести Ф. М. Достоевского «Двойник» на практическом занятии в вузе. В Tradiție și inovare în cercetarea științifică, ediția a V-a: Materialele Colloquia Professorum din 10 octombrie 2014 (с. 90–94). Presa universitară bălțeană. ISBN 978-9975-50-144-6.",
+    "meta": "(0,38 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/8c1bc87b-a338-4f90-962c-281b1cfc85ee"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104208198"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 36,
+    "year": 2014,
+    "type": "monograph",
+    "lang": "RU",
+    "tags": [
+      "monograph",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2014). Образно-символическая система романа И. А. Гончарова «Обломов». PIM. ISBN 978-606-13-1896-4.",
+    "meta": "(7,83 а. л.)  |  Google Книги  |  eLibrary (РИНЦ)  |  НЭБ (rusneb.ru)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "Google Книги",
+        "url": "https://books.google.md/books/about?id=zvjHDwAAQBAJ"
+      },
+      {
+        "label": "eLibrary (РИНЦ)",
+        "url": "https://elibrary.ru/item.asp?id=41856729"
+      },
+      {
+        "label": "НЭБ (rusneb.ru)",
+        "url": "https://rusneb.ru/catalog/000199_000009_009374176/"
+      },
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/0077db5f-5091-4beb-b4ee-60a85929fe59"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/41517549"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 37,
+    "year": 2014,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2014). Культурные «коды» в романе Саши Соколова «Школа для дураков». В VI Международная научная конференция «Русский язык в языковом и культурном пространстве Европы и мира: Человек. Сознание. Коммуникация. Интернет» (22–25 мая 2014 г.) (с. 287–297). ISBN 978-83-61-11628-8.",
+    "meta": "(0,64 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104196576"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 38,
+    "year": 2014,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2014). Интертекст в романе Саши Соколова «Школа для дураков». В А. А. Курулёнок (Ред.), Текст как единица филологической интерпретации: сборник статей IV Всероссийской научно-практической конференции с международным участием (25 января 2014 г., г. Куйбышев) (с. 180–184). Изд-во ООО «Немо Пресс». ISBN 978-5-903978-43-4.",
+    "meta": "(0,29 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104196759"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 39,
+    "year": 2014,
+    "type": "conference",
+    "lang": "RO",
+    "tags": [
+      "conference",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Brajuc, V. (2014). Intertext în romanul lui Sașa Sokolov „Școala pentru proști” (Analiza textului postmodern în ciclul universitar). În Colocviul Internațional „Filologia secolului al XXI-lea”, ediția a V-a: „Creativitatea lingvală: de la semn la text” (pp. 367–375). PIM. ISBN 978-606-13-2121-6.",
+    "meta": "(0,65 c. a.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104196913"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 40,
+    "year": 2014,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2014). Анализ поэтического текста в старших классах лицея (на материале лирики А. С. Пушкина и Н. М. Языкова). В Competitivitatea capitalului uman pe piața muncii în condițiile dezvoltării regionale și a integrării europene: Materialele Conferinței științifico-practice internaționale (22–23 mai 2013) (с. 180–184). Presa universitară bălțeană. ISBN 978-9975-50-127-9.",
+    "meta": "(0,44 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/84880bb6-240e-49ce-88e5-ebf02f472af3"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104173492"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 41,
+    "year": 2013,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2013). Шизофренический дискурс в романе Саши Соколова «Школа для дураков». В А. А. Курулёнок (Ред.), Текст как единица филологической интерпретации: сборник статей III Всероссийской научно-практической конференции с международным участием (25 апреля 2013 г., г. Куйбышев) (с. 150–157). Изд-во ООО «Немо Пресс». ISBN 978-5-903978-33-5.",
+    "meta": "(0,39 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104173098"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 42,
+    "year": 2013,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2013). Анализ романа Саши Соколова «Школа для дураков» на практическом занятии в вузе. В Textul. Abordări interdisciplinare în cercetarea literară, lingvistică și didactică: Materialele conferinței științifice internaționale (12 noiembrie 2013) (с. 282–287). UST. ISBN 978-9975-76-113-0.",
+    "meta": "(0,32 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 43,
+    "year": 2012,
+    "type": "journal",
+    "lang": "RO",
+    "tags": [
+      "journal",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Brajuk, V. (2012). Discursul schizofrenic în romanul lui Sașa Sokolov „Școala pentru proști”. SEMN: revistă literară, XV(1[53]), 23–32. ISSN 1857-0429.",
+    "meta": "(0,65 c. a.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/100445859"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 44,
+    "year": 2011,
+    "type": "dissertation",
+    "lang": "RU",
+    "tags": [
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2011). Образно-символическая система романа И. А. Гончарова «Обломов» [Диссертация на соискание учёной степени доктора филологии (PhD), Государственный университет Молдовы].",
+    "meta": "CNAA  |  BNRM (каталог)",
+    "links": [
+      {
+        "label": "CNAA",
+        "url": "http://www.cnaa.md/ru/thesis/20271/"
+      },
+      {
+        "label": "BNRM (каталог)",
+        "url": "https://www.bnrm.md/wp-content/uploads/2014/05/Teze-de-doctorat-2011.pdf"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 45,
+    "year": 2011,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2011). Тема творческой личности в романе Саши Соколова «Школа для дураков». Славянские чтения, вып. 6, 169–175. ISBN 978-9975-68-037-0. Категория C.",
+    "meta": "(0,38 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104172282"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 46,
+    "year": 2011,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2011). Японские мотивы в романе Саши Соколова «Школа для дураков». В XII Конгресс Международной ассоциации преподавателей русского языка и литературы «Русский язык и литература во времени и пространстве» (т. 4, с. 262–264). ISBN 978-7-5446-2256-1.",
+    "meta": "(0,27 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/104172789"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 47,
+    "year": 2011,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Brajuc, V. (2011). Поэтика постмодернизма в романе Саши Соколова «Школа для дураков». NRF: Noua Revistă Filologică, (1–2[3–4]), 91–104. ISSN 1857-1379.",
+    "meta": "(0,96 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/5757d2ae-2059-479e-bec9-a2fdde59e057"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/100445104"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 48,
+    "year": 2011,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2011). Образ чайной церемонии в романе Саши Соколова «Школа для дураков». В Literatura și gastronomie: Colocviu internațional (20–21 mai 2011) (с. 5–11). CEP USM. ISBN 978-9975-71-110-4.",
+    "meta": "(0,30 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 49,
+    "year": 2010,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "vampilov"
+    ],
+    "citation": "Бражук, В. (2010). Рефлектирующий герой в пьесе А. Вампилова «Утиная охота». В Наука, освіта, суспільство очима молодих: матеріали III Міжнародної науково-практичної конференції студентів та молодих науковців (с. 97–98). РВВ РДГУ.",
+    "meta": "(0,26 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 50,
+    "year": 2010,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2010). Тема еды в романе И. А. Гончарова «Обломов». В Literatura și gastronomie: 40 ani de activitate a Catedrei de Literatură Universală: Simpozion interuniversitar (4–5 decembrie 2009) (с. 21–26). CEP USM. ISBN 978-9975-71-060-2.",
+    "meta": "(0,26 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/101336885"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 51,
+    "year": 2010,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2010). Поэтика постмодернизма в романе Саши Соколова «Школа для дураков». В Diversitatea culturală și dialogul intercultural în procesul de comunicare: Materialele conferinței științifice internaționale (22–23 octombrie 2010) (с. 83–85). UST. ISBN 978-9975-76-045-4.",
+    "meta": "(0,12 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 52,
+    "year": 2009,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2009). Эстетическая функция славянских символов «дом», «путь», «свет» в романе И. А. Гончарова «Обломов». Славянские чтения, вып. 5, 140–147. ISBN 978-9975-68-037-0; 978-9975-68-122-3. Категория C.",
+    "meta": "(0,46 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/101334543"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 53,
+    "year": 2009,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2009). Пушкинский мотив «покоя» в романе И. А. Гончарова «Обломов»: лексико-стилистический аспект. В Наука, освіта, суспільство очима молодих: матеріали II Міжнародної науково-практичної конференції студентів та молодих науковців (с. 209–210). РВВ РДГУ.",
+    "meta": "(0,23 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 54,
+    "year": 2008,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2008). Мотивы «лени» и «покоя» в творчестве А. С. Пушкина и И. А. Гончарова. Studia Universitatis: revista științifică. Seria: Științe umanistice, (6[16]), 141–144. ISSN 1857-209X. Категория C.",
+    "meta": "(0,38 а. л.)  |  Studia Universitatis  |  OJS USM  |  Academia",
+    "links": [
+      {
+        "label": "Studia Universitatis",
+        "url": "https://humanities.studiamsu.md/nr-6-2008/"
+      },
+      {
+        "label": "OJS USM",
+        "url": "https://ojs.studiamsu.md/index.php/stiinte_umaniste/article/view/3060"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99953894"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 55,
+    "year": 2008,
+    "type": "journal",
+    "lang": "RO",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Brajuk, V. (2008). Oblomov, ospătând. SEMN: revistă literară, XI(3), 15–17. ISSN 1857-0429.",
+    "meta": "(0,45 c. a.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99955032"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 56,
+    "year": 2008,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov",
+      "pushkin"
+    ],
+    "citation": "Бражук, В. (2008, 6 июня). Общие мотивы в творчестве И. Гончарова и А. Пушкина. Русское слово, (22[186]), 17.",
+    "meta": "",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 57,
+    "year": 2007,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). Славянская символика «дома» в романе И. А. Гончарова «Обломов». Русин, (4[10]), 164–172. ISSN 1857-2685. Категория C.",
+    "meta": "(0,55 а. л.)  |  Русин (ТГУ)  |  eLibrary (РИНЦ)  |  КиберЛенинка",
+    "links": [
+      {
+        "label": "Русин (ТГУ)",
+        "url": "https://journals.tsu.ru/rusin/&journal_page=archive&id=1235&article_id=21073"
+      },
+      {
+        "label": "eLibrary (РИНЦ)",
+        "url": "https://elibrary.ru/item.asp?id=17358625"
+      },
+      {
+        "label": "КиберЛенинка",
+        "url": "https://cyberleninka.ru/article/n/slavyanskaya-simvolika-doma-v-romane-i-a-goncharova-oblomov"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 58,
+    "year": 2007,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). Обломовский вопрос и русская ментальность: эстетическая и стилистико-языковая характеристика. В Мир русского слова и русское слово в мире. Т. 7: Русская литература: история и современность. XI Конгресс МАПРЯЛ (17–23 сентября 2007 г., Варна, Болгария) (т. 7, с. 71–74). Heron Press. ISBN 978-954-580-220-1.",
+    "meta": "(0,32 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/101261017"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 59,
+    "year": 2007,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). Женские персонажи в романе И. А. Гончарова «Обломов» и их роль в раскрытии образа главного героя. Studia Universitatis: revista științifică. Seria: Științe umanistice, (10), 280–284. ISSN 1857-209X. Категория C.",
+    "meta": "(0,46 а. л.)  |  Studia Universitatis  |  OJS USM  |  Academia",
+    "links": [
+      {
+        "label": "Studia Universitatis",
+        "url": "https://humanities.studiamsu.md/nr-10-2007/"
+      },
+      {
+        "label": "OJS USM",
+        "url": "https://ojs.studiamsu.md/index.php/stiinte_umaniste/article/view/3018"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99875698"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 60,
+    "year": 2007,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). Проблема художественного образа в романе И. А. Гончарова «Обломов». Studia Universitatis: revista științifică. Seria: Științe umanistice, (4), 103–107. ISSN 1857-209X. Категория C.",
+    "meta": "(0,48 а. л.)  |  Studia Universitatis  |  OJS USM  |  Academia",
+    "links": [
+      {
+        "label": "Studia Universitatis",
+        "url": "https://humanities.studiamsu.md/nr-4-2007/"
+      },
+      {
+        "label": "OJS USM",
+        "url": "https://ojs.studiamsu.md/index.php/stiinte_umaniste/article/view/2909"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99767355"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 61,
+    "year": 2007,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). «Болеть душой» как славянская черта в характере Обломова. Славянские чтения, вып. 4, 185–188. ISBN 978-9975-68-037-0; 978-9975-68-038-7.",
+    "meta": "(0,21 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99764998"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 62,
+    "year": 2007,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2007). Анализ художественного текста в студенческой аудитории (на материале романа И. А. Гончарова «Обломов»). В Русский язык в Республике Молдова: реалии и перспективы: материалы республиканской научно-практической конференции (с. 198–199). ISBN 978-9975-9666-5-8.",
+    "meta": "(0,09 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 63,
+    "year": 2006,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2006). Инакомыслящий герой в романе И. А. Гончарова «Обломов»: эстетическая и стилистико-языковая характеристика. Analele științifice ale Universității de Stat din Moldova. Seria „Științe Filologice”, 141–145. ISSN 1811-265X. ISBN 978-9975-70-657-5. Категория C.",
+    "meta": "(0,56 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99614465"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 64,
+    "year": 2006,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov",
+      "vampilov"
+    ],
+    "citation": "Бражук, В. (2006). Герой с рефлектирующим сознанием в русской литературе. От Обломова к Зилову (на материале пьесы А. Вампилова «Утиная охота»). В Русская школа. Новаторство и традиции: материалы конференции «Духовно-нравственное воспитание в современной русской школе» (октябрь 2005 г.) (с. 46–50). ISBN 978-9975-62-160-1.",
+    "meta": "(0,29 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99610827"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 65,
+    "year": 2006,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2006). Влияние информативных возможностей рецепторов на содержание текста и правила его развёртывания (на материале романа И. А. Гончарова «Обломов»). В Инновации и прагматика филологических исследований: материалы Международной научной конференции, посвящённой памяти профессора В. Н. Мигирина (с. 88–93). Presa universitară bălțeană. ISBN 978-9975-50-009-8.",
+    "meta": "(0,25 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/7217deb5-99d5-4eca-90fa-fc6e844b8a87"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99613326"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 66,
+    "year": 2006,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2006). Обломов и Штольц – два мировосприятия. В А. Кощуг (Ред.), Tradiție și modernitate în abordarea limbajului: Materialele colocviului comemorativ internațional consacrat aniversării a 65-a de la nașterea profesorului Mircea Ioniță (25 noiembrie 2006, Bălți) (с. 264–265). Presa universitară bălțeană. ISBN 978-9975-50-014-2.",
+    "meta": "(0,06 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/939bc6d8-49ad-4881-b900-cbc36c1fe8dc"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99620237"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 67,
+    "year": 2005,
+    "type": "journal",
+    "lang": "RU",
+    "tags": [
+      "journal",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2005). В поисках утраченного рая. О смысле романа И. А. Гончарова «Обломов». Словесник, (3–4; приложение к газете «Русское слово», № 4[96], февраль 2005; № 6[98], март 2005).",
+    "meta": "(0,40 а. л.)",
+    "links": [],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 68,
+    "year": 2005,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "goncharov"
+    ],
+    "citation": "Бражук, В. (2005). Анализ художественного текста в студенческой аудитории (на материале романа И. А. Гончарова «Обломов»). В Calitatea formării specialiștilor în învățământul superior: strategii, forme, metode: Materialele Conferinței științifice internaționale consacrate aniversării a 60-a de la fundarea Universității de Stat „Alecu Russo” (5–7 octombrie 2005) (т. 1, с. 51–54). Presa universitară bălțeană. ISBN 9975-931-97-9.",
+    "meta": "(0,19 а. л.)  |  RIORA USARB  |  Academia",
+    "links": [
+      {
+        "label": "RIORA USARB",
+        "url": "http://riora.usarb.md:4000/items/10c9c9c8-daea-47c9-bc4e-c636a4cf0b00/full"
+      },
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99343934"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 69,
+    "year": 2004,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "goncharov"
+    ],
+    "citation": "Brajuc, V. (2004). Обломов – тип, образ, символ. В Strategii actuale în lingvistică, glotodidactică și știința literară: Materialele Conferinței Științifice Internaționale consacrate aniversării a 50-a de la fundarea Facultății de Limbi și Literaturi Străine (т. 4, с. 90–95). Presa universitară bălțeană. ISBN 9975-931-60-X.",
+    "meta": "(0,25 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99341397"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 70,
+    "year": 2003,
+    "type": "conference",
+    "lang": "RU",
+    "tags": [
+      "conference",
+      "cantemir",
+      "postmodern"
+    ],
+    "citation": "Бражук, В. (2003). Дмитрий Кантемир и «Описание Молдовы» в контексте постмодернизма. В Национальные образы мира: Единство – Разнообразие – Справедливость: материалы Международной научно-практической конференции (22–23 октября 2003 г.) (с. 86–97). ISBN 9975-9693-7-2.",
+    "meta": "(0,70 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99276618"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 71,
+    "year": 2003,
+    "type": "journal",
+    "lang": "RO",
+    "tags": [
+      "journal",
+      "cantemir",
+      "postmodern"
+    ],
+    "citation": "Brajuk, V. (2003). Condiția postmodernă a „Descrierii Moldovei” de D. Cantemir. SEMN: revistă literară, VI(3–4), 40–45. ISSN 1857-0429.",
+    "meta": "(0,76 c. a.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99377057"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 72,
+    "year": 2002,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2002). Японские мотивы в повести Саши Соколова «Школа для дураков». В Актуальные проблемы межкультурной коммуникации в новых геополитических условиях: материалы Международной научно-практической конференции (27–29 мая 2002 г.) (с. 101–103). РИО ПГУ.",
+    "meta": "(0,16 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99276093"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  },
+  {
+    "id": 73,
+    "year": 2001,
+    "type": "abstract",
+    "lang": "RU",
+    "tags": [
+      "abstract",
+      "sokolov"
+    ],
+    "citation": "Бражук, В. (2001). К вопросу об ассоциативности в повести Саши Соколова «Школа для дураков». В Актуальные проблемы современной филологии: материалы Международной научной конференции, посвящённой 80-летию профессора В. Н. Мигирина (с. 213–215).",
+    "meta": "(0,14 а. л.)  |  Academia",
+    "links": [
+      {
+        "label": "Academia",
+        "url": "https://www.academia.edu/99250474"
+      }
+    ],
+    "in_press": false,
+    "html_url": null,
+    "pdf_urls": []
+  }
+]
