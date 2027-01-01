@@ -68,7 +68,7 @@ a:hover {
 /* Author Hero */
 .author-hero {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 28px;
   margin-bottom: 24px;
 }
@@ -83,7 +83,6 @@ a:hover {
   border: 1px solid var(--rule);
   background: var(--band);
   display: block;
-  margin-top: 6px;
 }
 .hero-text h1 {
   font-family: var(--serif);
@@ -119,8 +118,8 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 11px;
-  font-size: 13.5px;
+  gap: 6px 15px;
+  font-size: 14px;
   line-height: 1.5;
 }
 .profile-links .cv-link {
